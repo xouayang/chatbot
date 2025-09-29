@@ -1,0 +1,14 @@
+What is your company name?
+Our company is TechVision, a leading provider of AI solutions.
+
+What services do you provide?
+We provide chatbot development, document search systems, and AI-powered analytics.
+
+What is the price of the premium plan?
+The premium plan costs $99 per month and includes unlimited document uploads.
+
+How can I contact support?
+You can contact our support team by email at support@techvision.com or call +1-800-555-1234.
+
+Where is your office located?
+Our headquarters is located in San Francisco, California, USA.

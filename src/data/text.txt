@@ -1,5 +1,0 @@
-**Definition of Definiftions:**
-A definition is a statement that explains the meaning of a word, term, or concept. It is used to clarify, formalize, and provide a precise understanding of a particular subject.
-
-**Definition of Embeddings:**
-In machine learning, embeddings are dense vector representations of objects like words, sentences, or documents. They capture the semantic meaning and relationships between different pieces of information.
